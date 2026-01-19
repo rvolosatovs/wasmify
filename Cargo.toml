@@ -1,0 +1,11 @@
+[package]
+name = "wasmify"
+version = "0.1.0"
+edition = "2024"
+repository = "https://github.com/rvolosatovs/wasmify"
+
+[dependencies]
+anyhow = "1"
+bad64 = "0.12"
+goblin = "0.10"
+wasm-encoder = "0.244"
